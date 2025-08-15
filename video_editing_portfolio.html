@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video Editing Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(180deg, #1c1c1e 0%, #000000 100%);
+            color: #f5f5f7;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem;
+            backdrop-filter: blur(20px);
+            background: rgba(28, 28, 30, 0.8);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            margin: 0;
+            background: linear-gradient(90deg, #0a84ff, #30d158);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        nav {
+            margin-top: 1.5rem;
+        }
+
+        nav a {
+            margin: 0 1rem;
+            color: #0a84ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 3rem;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .video-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(20px);
+        }
+
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+        }
+
+        .video-card video {
+            width: 100%;
+            display: block;
+        }
+
+        .video-card h3 {
+            padding: 1rem;
+            margin: 0;
+            font-size: 1.2rem;
+            color: #f5f5f7;
+        }
+
+        .about {
+            max-width: 900px;
+            margin: auto;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        footer {
+            background: rgba(28,28,30,0.8);
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        a {
+            color: #0a84ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Basharat Dar</h1>
+    <p>Professional Video Editor | Commercials • YouTube • Social Media</p>
+    <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="portfolio" class="portfolio">
+    <div class="video-card">
+        <video controls>
+            <source src="video1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h3>Commercial Project</h3>
+    </div>
+
+    <div class="video-card">
+        <video controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+        <h3>YouTube Editing</h3>
+    </div>
+
+    <div class="video-card">
+        <video controls>
+            <source src="video3.mp4" type="video/mp4">
+        </video>
+        <h3>Social Media Reel</h3>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am a passionate video editor with a keen eye for detail and storytelling. With years of experience editing for commercials, YouTube creators, and social media influencers, I deliver videos that not only look great but connect with audiences emotionally. My work blends creativity with precision to achieve cinematic results.</p>
+</section>
+
+<footer id="contact">
+    <p>📧 <a href="mailto:your-email@example.com">your-email@example.com</a> | Fiverr: <a href="https://www.fiverr.com/theonegamer794" target="_blank">@theonegamer794</a></p>
+</footer>
+
+</body>
+</html>
